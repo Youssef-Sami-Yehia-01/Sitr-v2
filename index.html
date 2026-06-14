@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===== Primary SEO ===== -->
+  <title>ستر | نقاب وخُمُر وعبايات فاخرة — صنع في مصر | SITR</title>
+  <meta name="description" content="ستر — متجر مصري للنقاب والخُمُر والعبايات بخامات فاخرة لا تشف ولا تلتصق. شحن لجميع المحافظات والدفع عند الاستلام. حياؤكِ تاجُكِ." />
+  <meta name="keywords" content="نقاب, خمار, عباية, نقاب فراشة, شيفون كوري, متجر نقاب مصر, niqab, khimar, abaya, modest wear Egypt" />
+  <link rel="canonical" href="https://sitr.eg/" />
+  <link rel="alternate" hreflang="ar" href="https://sitr.eg/" />
+  <link rel="alternate" hreflang="en" href="https://sitr.eg/?lang=en" />
+  <link rel="alternate" hreflang="x-default" href="https://sitr.eg/" />
+  <meta name="theme-color" content="#0b0a08" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- ===== Open Graph / Twitter ===== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SITR | ستر" />
+  <meta property="og:title" content="ستر | حياؤكِ تاجُكِ — نقاب وعبايات فاخرة" />
+  <meta property="og:description" content="خامات مستوردة لا تشف ولا تلتصق، قصّات مريحة لصيف مصر، وشحن لجميع المحافظات." />
+  <meta property="og:url" content="https://sitr.eg/" />
+  <meta property="og:image" content="https://sitr.eg/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="ar_EG" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ستر | حياؤكِ تاجُكِ — نقاب وعبايات فاخرة" />
+  <meta name="twitter:description" content="خامات مستوردة لا تشف ولا تلتصق، وشحن لجميع محافظات مصر." />
+  <meta name="twitter:image" content="https://sitr.eg/og.png" />
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="manifest" href="/manifest.json" />
+
+  <!-- Critical inline CSS: fully styles the dark preloader so the loading
+       screen renders correctly from the very first frame — no flash of an
+       unstyled preloader before it (dev / slow connections). Values mirror
+       the bundled stylesheet so there's no jump once it loads. -->
+  <style>
+    html { background: #140f1d; }
+    body { margin: 0; background: #140f1d; color: #f5f1fa;
+           font-family: 'Tajawal', system-ui, sans-serif; }
+    #preloader { position: fixed; inset: 0; z-index: 100; display: grid;
+                 place-items: center; background: #140f1d; }
+    #preloader .preloader__inner { text-align: center; display: grid; justify-items: center; gap: 1.4rem; }
+    #preloader .preloader__mark { width: 30px; height: 30px; color: #e7dff2; }
+    #preloader .preloader__hello { font-family: 'Amiri', serif; font-weight: 700; line-height: 1;
+                 font-size: clamp(2.6rem, 7vw, 5rem); color: #f5f1fa; }
+    /* The veil starts closed (two dark panels meeting at centre), painted from
+       frame one so the niqab reveal has no flash behind the preloader. */
+    .veil { position: fixed; inset: 0; z-index: 30; pointer-events: none; }
+    .veil__panel { position: absolute; inset-inline: 0; height: 50vh; background: #140f1d; }
+    .veil__panel--top { top: 0; }
+    .veil__panel--bottom { bottom: 0; }
+  </style>
+
+  <!-- ===== Fonts ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500&family=Tajawal:wght@300;400;500;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Static structured data: the store itself. Product/FAQ JSON-LD is injected
+       at runtime from src/data (single source of truth, see src/utils/seo.js). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "ستر",
+    "alternateName": "SITR",
+    "description": "متجر مصري للنقاب والخُمُر والعبايات بخامات فاخرة.",
+    "url": "https://sitr.eg/",
+    "logo": "https://sitr.eg/favicon.svg",
+    "image": "https://sitr.eg/og.png",
+    "currenciesAccepted": "EGP",
+    "paymentAccepted": "Cash on Delivery, InstaPay, Vodafone Cash",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Cairo",
+      "addressCountry": "EG"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+20-100-123-4567",
+      "contactType": "customer service",
+      "availableLanguage": ["Arabic", "English"]
+    }
+  }
+  </script>
+
+  <script type="module" src="/src/main.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">تخطّي إلى المحتوى</a>
+
+  <!-- Single fullscreen WebGL canvas — every 3D scene renders here -->
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===== Preloader: a greeting in many tongues, settling into Arabic ===== -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <svg class="preloader__mark" viewBox="0 0 48 48" aria-hidden="true">
+        <use href="#icon-star8" />
+      </svg>
+      <p class="preloader__hello" id="preload-hello" dir="ltr">Hello</p>
+    </div>
+  </div>
+
+  <!-- ===== The veil: two panels that part from the centre like a niqab,
+       opening to an eye-slit, then fully as you scroll. ===== -->
+  <div id="veil" class="veil" aria-hidden="true">
+    <div class="veil__panel veil__panel--top"></div>
+    <div class="veil__panel veil__panel--bottom"></div>
+    <span class="veil__eye" aria-hidden="true"></span>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header id="header" class="header">
+    <nav class="nav" aria-label="القائمة الرئيسية" data-i18n-aria="nav.label">
+      <a class="nav__brand" href="#hero" aria-label="ستر — الرئيسية" data-i18n-aria="nav.home">
+        <svg class="nav__mark" viewBox="0 0 48 48" aria-hidden="true"><use href="#icon-star8" /></svg>
+        <span class="nav__name">سِتر</span>
+      </a>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#collection" data-i18n="nav.collection">المجموعة</a></li>
+        <li><a href="#story" data-i18n="nav.story">حكايتنا</a></li>
+        <li><a href="#fabrics" data-i18n="nav.fabrics">الخامات</a></li>
+        <li><a href="#faq" data-i18n="nav.faq">الأسئلة</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">تواصلي</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button id="lang-toggle" class="nav__lang" type="button" aria-label="Switch to English">EN</button>
+        <button id="cart-toggle" class="nav__cart" type="button" aria-label="سلة التسوق" data-i18n-aria="nav.cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-bag" /></svg>
+          <span id="cart-count" class="nav__cart-count" hidden>0</span>
+        </button>
+        <button id="menu-toggle" class="nav__menu" type="button" aria-expanded="false"
+          aria-label="القائمة" data-i18n-aria="nav.menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section id="hero" class="hero">
+      <div class="hero__content">
+        <p class="hero__kicker" data-i18n="hero.kicker">صُنع بحُبّ في القاهرة</p>
+        <h1 class="hero__title" data-i18n="hero.title">حياؤكِ تاجُكِ</h1>
+        <p class="hero__sub" data-i18n="hero.sub">
+          نقابٌ وخُمُرٌ وعباياتٌ بخاماتٍ فاخرة وقصّاتٍ مدروسة —
+          صُنعت في مصر، لتُلبَس بفخر.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--solid" href="#collection" data-i18n="hero.ctaShop">تسوّقي المجموعة</a>
+          <a class="btn btn--ghost" href="#story" data-i18n="hero.ctaStory">اعرفي حكايتنا</a>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span data-i18n="hero.scroll">مرّري للأسفل</span>
+        <i class="hero__scroll-line"></i>
+      </div>
+    </section>
+
+    <!-- ===== Marquee ===== -->
+    <p class="sr-only" data-i18n="marquee.sr">
+      شحن لجميع محافظات مصر — الدفع عند الاستلام — خامات لا تشف ولا تلتصق — استبدال خلال ١٤ يومًا.
+    </p>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marquee-track"></div>
+    </div>
+
+    <!-- ===== Story / Philosophy ===== -->
+    <section id="story" class="section story">
+      <header class="section__head" data-reveal>
+        <p class="section__kicker" data-i18n="story.kicker">لماذا السِّتر؟</p>
+        <h2 class="section__title" data-i18n="story.title">جمالٌ لا يُستعرَض</h2>
+      </header>
+
+      <figure class="story__verse" data-reveal>
+        <blockquote lang="ar" dir="rtl">
+          <p>﴿ يَا أَيُّهَا النَّبِيُّ قُل لِّأَزْوَاجِكَ وَبَنَاتِكَ وَنِسَاءِ الْمُؤْمِنِينَ يُدْنِينَ عَلَيْهِنَّ مِن جَلَابِيبِهِنَّ ۚ ذَٰلِكَ أَدْنَىٰ أَن يُعْرَفْنَ فَلَا يُؤْذَيْنَ ۗ وَكَانَ اللَّهُ غَفُورًا رَّحِيمًا ﴾</p>
+        </blockquote>
+        <p class="story__verse-trans" data-i18n="story.verseTrans" hidden></p>
+        <figcaption data-i18n="story.verseRef">سورة الأحزاب — الآية ٥٩</figcaption>
+      </figure>
+
+      <div class="story__body">
+        <p data-reveal data-i18n="story.p1">
+          في زمنٍ يقيس الجمال بما يُعرَض، نؤمن أن أجمل ما فيكِ ليس مشاعًا.
+          النقاب ليس حاجزًا بينكِ وبين العالم؛ بل اختيارٌ واثقٌ يقول: أنا أملك نفسي.
+        </p>
+        <p data-reveal data-i18n="story.p2">
+          لذلك نصنع قطعًا تحترم اختيارك: خامات لا تشف ولا تلتصق، قصّات تتنفس
+          في حر مصر، وتفاصيل تجعل الالتزام أسهل وأجمل — كل يوم.
+        </p>
+      </div>
+
+      <ul class="story__values">
+        <li class="value-card" data-reveal>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><use href="#icon-star8" /></svg>
+          <h3 data-i18n="story.v1t">حياء</h3>
+          <p data-i18n="story.v1d">«الحياء شعبة من الإيمان» — متفق عليه. نصمّم لما يُرضي الله أولًا.</p>
+        </li>
+        <li class="value-card" data-reveal>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><use href="#icon-star8" /></svg>
+          <h3 data-i18n="story.v2t">جودة</h3>
+          <p data-i18n="story.v2d">خامات مستوردة مُختبَرة ضد الشفافية والكهرباء الساكنة، وخياطة تتحمل الاستخدام اليومي.</p>
+        </li>
+        <li class="value-card" data-reveal>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><use href="#icon-star8" /></svg>
+          <h3 data-i18n="story.v3t">راحة</h3>
+          <p data-i18n="story.v3d">أوزان خفيفة وتهوية مدروسة، لأن الالتزام لا يعني الاختناق في صيف مصر.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== Collection ===== -->
+    <section id="collection" class="section collection">
+      <header class="section__head" data-reveal>
+        <p class="section__kicker" data-i18n="collection.kicker">المجموعة</p>
+        <h2 class="section__title" data-i18n="collection.title">قطعٌ صُمّمت لتدوم</h2>
+        <p class="section__sub" data-i18n="collection.sub">كل قطعة تُعرض هنا بنسيجها الحقيقي — منسوجة ضوئيًا أمامك.</p>
+      </header>
+      <ul id="product-grid" class="collection__grid"></ul>
+    </section>
+
+    <!-- ===== Fabrics ===== -->
+    <section id="fabrics" class="section fabrics">
+      <header class="section__head" data-reveal>
+        <p class="section__kicker" data-i18n="fabrics.kicker">الخامات</p>
+        <h2 class="section__title" data-i18n="fabrics.title">ما تلمسينه يصنع الفرق</h2>
+        <p class="section__sub" data-i18n="fabrics.sub">المسي القماش قبل أن يصلك — اختاري خامة لتتغير الستارة خلفك.</p>
+      </header>
+      <div class="fabrics__tabs" role="tablist" aria-label="الخامات" data-i18n-aria="fabrics.kicker" id="fabric-tabs"></div>
+      <div class="fabrics__panel" id="fabric-panel" data-reveal></div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <section id="testimonials" class="section testimonials">
+      <header class="section__head" data-reveal>
+        <p class="section__kicker" data-i18n="testimonials.kicker">قالوا عنّا</p>
+        <h2 class="section__title" data-i18n="testimonials.title">من بناتنا المنتقبات</h2>
+      </header>
+      <ul class="testimonials__grid">
+        <li class="quote-card" data-reveal>
+          <p data-i18n="testimonials.t1">«أول مرة ألبس نقابًا وأنساه طوال اليوم. الشيفون فعلًا لا يلتصق ولا يشف.»</p>
+          <footer data-i18n="testimonials.n1">أم عبد الرحمن — القاهرة</footer>
+        </li>
+        <li class="quote-card" data-reveal>
+          <p data-i18n="testimonials.t2">«الخمار الملكي قصّته واسعة ومحتشمة من غير ثِقل. جودة تستاهل كل جنيه.»</p>
+          <footer data-i18n="testimonials.n2">سارة م. — الإسكندرية</footer>
+        </li>
+        <li class="quote-card" data-reveal>
+          <p data-i18n="testimonials.t3">«التغليف راقٍ والتوصيل أسرع مما توقعت. حسّيت إني أشتري من دار أزياء عالمية.»</p>
+          <footer data-i18n="testimonials.n3">هاجر ع. — المنصورة</footer>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="section faq">
+      <header class="section__head" data-reveal>
+        <p class="section__kicker" data-i18n="faq.kicker">الأسئلة الشائعة</p>
+        <h2 class="section__title" data-i18n="faq.title">كل ما تودّين معرفته</h2>
+      </header>
+      <div class="faq__list" id="faq-list">
+        <details class="faq__item" data-reveal>
+          <summary data-i18n="faq.q1">كيف أختار مقاسي؟</summary>
+          <p data-i18n="faq.a1">النقاب مقاس حر يناسب الجميع. الخُمُر متاحة بأطوال ١١٠ و١٣٠ و١٥٠ سم — قيسي من أعلى الرأس حتى الطول الذي ترتاحين له. العبايات من مقاس ٥٢ حتى ٦٢، وجدول المقاسات داخل صفحة كل منتج.</p>
+        </details>
+        <details class="faq__item" data-reveal>
+          <summary data-i18n="faq.q2">كم يستغرق الشحن وكم تكلفته؟</summary>
+          <p data-i18n="faq.a2">القاهرة والجيزة خلال ٢–٣ أيام عمل، وباقي المحافظات ٣–٥ أيام. الشحن ٦٠ جنيهًا، ومجاني للطلبات فوق ١٠٠٠ جنيه. الدفع عند الاستلام أو عبر إنستاباي وفودافون كاش.</p>
+        </details>
+        <details class="faq__item" data-reveal>
+          <summary data-i18n="faq.q3">هل الخامة تشف أو تلتصق؟</summary>
+          <p data-i18n="faq.a3">لا. الشيفون الكوري لدينا مُختبَر بطبقتين ضد الشفافية تحت ضوء الشمس المباشر، ومعالج ضد الكهرباء الساكنة فلا يلتصق بالوجه ولا بالملابس.</p>
+        </details>
+        <details class="faq__item" data-reveal>
+          <summary data-i18n="faq.q4">ما سياسة الاستبدال والإرجاع؟</summary>
+          <p data-i18n="faq.a4">يحق لك الاستبدال أو الإرجاع خلال ١٤ يومًا من الاستلام بشرط أن تكون القطعة بحالتها الأصلية. تواصلي معنا على واتساب وسنرتب الاستلام من باب بيتك.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer id="contact" class="footer">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <p class="footer__logo">سِتر</p>
+        <p data-i18n="footer.blurb">دار مصرية لملابس المنتقبات — نصمم بحياء، ونخيط بإتقان، ونوصّل لباب بيتك في كل محافظات مصر.</p>
+      </div>
+      <nav class="footer__col" aria-label="روابط" data-i18n-aria="footer.linksTitle">
+        <h3 data-i18n="footer.linksTitle">روابط</h3>
+        <a href="#collection" data-i18n="nav.collection">المجموعة</a>
+        <a href="#story" data-i18n="nav.story">حكايتنا</a>
+        <a href="#fabrics" data-i18n="nav.fabrics">الخامات</a>
+        <a href="#faq" data-i18n="nav.faq">الأسئلة</a>
+      </nav>
+      <div class="footer__col">
+        <h3 data-i18n="footer.contactTitle">تواصلي معنا</h3>
+        <a href="https://wa.me/201001234567" rel="noopener" target="_blank">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-whatsapp" /></svg>
+          <span dir="ltr">+20 100 123 4567</span>
+        </a>
+        <a href="mailto:salam@sitr.eg"><span dir="ltr">salam@sitr.eg</span></a>
+        <p data-i18n="footer.city">القاهرة — جمهورية مصر العربية</p>
+      </div>
+      <div class="footer__col">
+        <h3 data-i18n="footer.payTitle">الدفع والشحن</h3>
+        <p data-i18n="footer.payDesc">الدفع عند الاستلام · إنستاباي · فودافون كاش</p>
+        <p data-i18n="footer.shipDesc">شحن ٢–٥ أيام لجميع المحافظات</p>
+      </div>
+    </div>
+    <div class="footer__base">
+      <p data-i18n="footer.rights">© ٢٠٢٦ ستر — جميع الحقوق محفوظة</p>
+      <p data-i18n="footer.madeIn">صُنع بحياءٍ في مصر 🤍</p>
+    </div>
+  </footer>
+
+  <!-- ===== Quick view dialog (filled by JS) ===== -->
+  <div id="quickview" class="quickview" role="dialog" aria-modal="true" aria-hidden="true"
+       aria-label="عرض سريع للمنتج" data-i18n-aria="modal.label">
+    <div class="quickview__backdrop" data-close></div>
+    <div class="quickview__panel">
+      <button class="icon-btn quickview__close" type="button" data-close aria-label="إغلاق" data-i18n-aria="modal.close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-close" /></svg>
+      </button>
+      <div class="quickview__media"><div id="quickview-canvas-host"></div></div>
+      <div class="quickview__info" id="quickview-info"></div>
+    </div>
+  </div>
+
+  <!-- ===== Cart drawer (filled by JS) ===== -->
+  <aside id="cart" class="cart" role="dialog" aria-modal="true" aria-hidden="true"
+         aria-label="سلة التسوق" data-i18n-aria="cart.title">
+    <div class="cart__backdrop" data-close></div>
+    <div class="cart__panel">
+      <header class="cart__head">
+        <h2 data-i18n="cart.title">سلة التسوق</h2>
+        <button class="icon-btn" type="button" data-close aria-label="إغلاق" data-i18n-aria="modal.close">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-close" /></svg>
+        </button>
+      </header>
+      <div class="cart__items" id="cart-items"></div>
+      <footer class="cart__foot" id="cart-foot"></footer>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- ===== Shared SVG symbols ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="icon-star8" viewBox="0 0 48 48">
+        <path fill="currentColor" d="M24 2l4.9 12.2L41 9l-5.2 12.1L48 24l-12.2 2.9L41 39l-12.1-5.2L24 46l-4.9-12.2L7 39l5.2-12.1L0 24l12.2-2.9L7 9l12.1 5.2z"/>
+        <circle cx="24" cy="24" r="5.5" fill="var(--ink, #0b0a08)"/>
+      </symbol>
+      <symbol id="icon-bag" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+          d="M5 8h14l-1.2 12.2a1.8 1.8 0 0 1-1.8 1.8H8a1.8 1.8 0 0 1-1.8-1.8L5 8Zm3.5 0V6.5a3.5 3.5 0 0 1 7 0V8"/>
+      </symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/>
+      </symbol>
+      <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.6.1-.8l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 2.6 1.1 2.6.7 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3Z"/>
+      </symbol>
+      <symbol id="icon-plus" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M12 5v14M5 12h14"/>
+      </symbol>
+      <symbol id="icon-minus" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M5 12h14"/>
+      </symbol>
+      <symbol id="icon-trash" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+          d="M4 7h16M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2m3 0-.8 12.1a2 2 0 0 1-2 1.9H8.8a2 2 0 0 1-2-1.9L6 7m4 4v6m4-6v6"/>
+      </symbol>
+    </defs>
+  </svg>
+</body>
+</html>

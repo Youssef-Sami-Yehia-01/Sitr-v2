@@ -1,0 +1,12 @@
+{
+  "name": "ستر | SITR",
+  "short_name": "ستر",
+  "description": "متجر مصري للنقاب والخُمُر والعبايات بخامات فاخرة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0a08",
+  "theme_color": "#0b0a08",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
